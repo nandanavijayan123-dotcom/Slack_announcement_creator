@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IBM Slack Announcement Generator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>IBM Slack Announcement Generator</h1>
+            <p>Create professional Slack announcements with IBM styling</p>
+            <div class="banner-helper">
+                <span>Need a banner? </span>
+                <a href="https://pages.github.ibm.com/Noah-Trevino/ibm-compose/build/slack-banner" target="_blank" rel="noopener noreferrer" class="banner-link">
+                    Create one with IBM Compose Slack Banner Creator →
+                </a>
+            </div>
+        </header>
+
+        <div class="main-content">
+            <div class="form-section">
+                <h2>Select Announcement Type</h2>
+                <select id="announcementType" class="form-control">
+                    <option value="">-- Choose Template --</option>
+                    <option value="program-intro">Program Introduction</option>
+                    <option value="reminder">Reminder Announcement</option>
+                    <option value="5min-reminder">5 Minute Reminder</option>
+                    <option value="15min-reminder">15 Minute Reminder</option>
+                    <option value="playback">Playback Recording</option>
+                    <option value="coming-soon">Coming Soon</option>
+                    <option value="launch">Launch Announcement</option>
+                </select>
+
+                <div id="formFields" class="form-fields"></div>
+
+                <button id="generateBtn" class="btn-primary" disabled>Generate Slack Code</button>
+            </div>
+
+            <div class="preview-section">
+                <div class="preview-header">
+                    <h2>Preview</h2>
+                    <button id="copyBtn" class="btn-secondary" disabled>Copy JSON Code</button>
+                </div>
+                <div id="preview" class="preview-box">
+                    <p class="placeholder">Select a template and fill in the details to see the preview</p>
+                </div>
+                <div id="codeOutput" class="code-output" style="display: none;">
+                    <h3>Slack Block Kit JSON</h3>
+                    <pre id="jsonCode"></pre>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
